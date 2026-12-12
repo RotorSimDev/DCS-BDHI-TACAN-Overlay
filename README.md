@@ -1,5 +1,5 @@
 # DCS-BDHI-TACAN-Overlay
-A gauge overlay that can be used to simulate a TACAN station on any vessel in a DCS mission.
+A gauge overlay that can be used to simulate a TACAN station on any vessel, vehicle, or object in a DCS mission.
 
 Background
 ----------
